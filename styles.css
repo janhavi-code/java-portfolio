@@ -31,3 +31,25 @@ body.motion-ready .reveal-right.is-visible { transform: translateX(0); }
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   body.motion-ready .reveal { opacity: 1; transform: none; }
 }
+
+
+/* PulseDaily AI project card */
+.art-pulse { background: radial-gradient(circle at 50% 45%,#263e72,#10182c 72%); }
+.pulse-dashboard { position:relative; z-index:1; width:220px; min-height:126px; padding:12px; border:1px solid #8298e966; border-radius:8px; background:linear-gradient(145deg,#182641,#10182b); box-shadow:0 16px 38px #0008; transform:rotate(-3deg); }
+.pulse-dash-head { display:flex; justify-content:space-between; align-items:center; color:#e1e8ff; font:700 10px "DM Mono",monospace; }
+.pulse-dash-head i { width:7px; height:7px; border-radius:50%; background:#75e0b1; box-shadow:0 0 10px #75e0b1; }
+.pulse-feature { display:flex; justify-content:space-between; margin-top:13px; padding:9px; border-radius:5px; background:#28395d; color:#aabaff; font:8px "DM Mono",monospace; }
+.pulse-feature span { color:#8ee0c0; }
+.pulse-bars { display:flex; gap:5px; margin-top:10px; }
+.pulse-bars i { height:4px; width:31%; border-radius:4px; background:#8298e977; }
+.pulse-bars i:nth-child(2) { width:22%; background:#a58bea99; }
+.pulse-bars i:nth-child(3) { width:37%; background:#73d5bd88; }
+.pulse-ai { margin-top:10px; color:#a9b5d3; font:7px "DM Mono",monospace; letter-spacing:.7px; }
+.pulse-ai span { color:#c2a2ff; margin-right:5px; }
+.pulse-orbit { position:absolute; border:1px solid #8d9bf044; border-radius:50%; }
+.orbit-one { width:270px; height:115px; transform:rotate(24deg); }
+.orbit-two { width:190px; height:155px; transform:rotate(-28deg); border-color:#8f75d933; }
+.project-links { display:flex; flex-wrap:wrap; gap:15px; margin-top:17px; }
+.project-links a { color:#b9b2ff; font:9px "DM Mono",monospace; border-bottom:1px solid #8e83ff66; padding-bottom:3px; }
+.project-links a:hover { color:#fff; border-color:#fff; }
+@media(max-width:620px) { .project-links { gap:12px; } }
